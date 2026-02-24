@@ -8,3 +8,5 @@ export function useLocalStorage<T>(key: string, init: T): [T, (v: T) => void] {
   useEffect(() => { localStorage.setItem(key, JSON.stringify(state)); }, [key, state]);
   return [state, setState];
 }
+
+// v2
