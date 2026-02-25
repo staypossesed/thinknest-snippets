@@ -6,3 +6,5 @@ export function useEventListener<K extends keyof WindowEventMap>(event: K, handl
     return () => window.removeEventListener(event, handler);
   }, [event, handler]);
 }
+
+// v2
